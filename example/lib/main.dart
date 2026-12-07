@@ -36,6 +36,7 @@ class MyAppState extends State<MyApp> {
         Locale("fi"),
         Locale("fr"),
         Locale("gl"),
+        Locale("gu"),
         Locale("ha"),
         Locale("he"),
         Locale("hi"),

@@ -51,6 +51,7 @@ flutter:
     - packages/country_code_picker/src/i18n/fi.json
     - packages/country_code_picker/src/i18n/fr.json
     - packages/country_code_picker/src/i18n/gl.json
+    - packages/country_code_picker/src/i18n/gu.json
     - packages/country_code_picker/src/i18n/el.json
     - packages/country_code_picker/src/i18n/he.json
     - packages/country_code_picker/src/i18n/hi.json

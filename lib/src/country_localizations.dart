@@ -68,6 +68,7 @@ class _CountryLocalizationsDelegate extends LocalizationsDelegate<CountryLocaliz
       "fi",
       "fr",
       "gl",
+      "gu",
       "ha",
       "he",
       "hi",
