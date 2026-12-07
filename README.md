@@ -11,7 +11,7 @@
 
 A flutter package for showing a country code selector.
 
-It supports i18n for 70 languages.
+It supports i18n for 71 languages.
 
 Check the example on web! https://imtoori.dev/CountryCodePicker/#/
 
@@ -83,6 +83,7 @@ Just add the `CountryLocalizations.delegate` in the list of your app delegates
         Locale("fi"),
         Locale("fr"),
         Locale("gl"),
+        Locale("gu"),
         Locale("ha"),
         Locale("he"),
         Locale("hi"),
